@@ -1,5 +1,3 @@
-# How to create a bootable USB stick
-
 ## macOS
 
 Use `Disk Utility` and format the USB with following config:
